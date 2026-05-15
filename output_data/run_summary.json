@@ -1,0 +1,8 @@
+{
+  "total_files_processed": 1,
+  "files_with_errors": [],
+  "total_tables_extracted": 1,
+  "tables_below_threshold": 0,
+  "average_confidence_score": 0.8462,
+  "run_timestamp": "2026-05-15T02:58:05.466711+00:00"
+}

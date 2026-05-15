@@ -1,0 +1,7 @@
+version: '3.8'
+services:
+  pdf-pipeline:
+    build: .
+    volumes:
+      - ./input_data:/app/input_data
+      - ./output_data:/app/output_data
